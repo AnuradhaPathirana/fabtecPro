@@ -1,0 +1,409 @@
+body{
+    background-color:#1a1a1a;
+}
+
+.header-top {
+    font-size: 14px;
+    background-color: #1a1a1a !important;
+}
+
+.header-btn-contact{
+
+}
+.brand-text h5 {
+    font-size: 18px;
+    line-height: 1;
+}
+
+.brand-text small {
+    font-size: 12px;
+    color: #666;
+}
+
+
+.header-area .main-nav .logo img{
+    background: #212741;
+    border: 1px solid #eadd8e;
+}
+.header-area .main-nav .nav li:last-child a{
+    background-color: #002e6e;
+    color: #ffffff;
+}
+
+.logo-container h2{
+    color: #1a1a1a;
+    line-height: 25px;
+}
+.logo-container .brand-text small{
+    letter-spacing: 3.6px;
+}
+#hero-slider-pagination-dots {
+        bottom: 24%;
+            width: 100%;
+            display: flex;
+            gap: 1%;
+            justify-content: center;
+}
+
+/* Mobile styles */
+@media (max-width: 767px) {
+    #hero-slider-pagination-dots {
+        position: absolute;
+        left: 0;
+        top: 95%;
+        bottom: auto;
+        /* reset bottom */
+    }
+
+        .header-area .main-nav .menu-trigger span:before,
+        .header-area .main-nav .menu-trigger span:after{
+                background-color: #000000;
+        }
+        .header-area .main-nav .menu-trigger span:before, .header-area .main-nav .menu-trigger span:after{
+                background-color: #000000;
+        }
+        .header-area .main-nav .menu-trigger.active span:after{
+                background-color: #000000;
+        }
+        .header-area .main-nav .menu-trigger.active span:before{
+                background-color: #000000;
+        }
+        .header-area .main-nav .menu-trigger span{
+            background-color: #000000;
+        }
+        .header-area .main-nav .menu-trigger{
+            top: 61px;
+        }
+        .mobile-menu-view{
+            background-color: #ffffff;
+            
+        }
+        .mobile-menu-view li a{
+            color: #212741;
+        }
+        .header-area.header-sticky .nav{
+            margin-top: 0px !important;
+            display: none;
+            flex-direction: column;
+            padding: 2%;
+            width: 50%;
+            right: 3px;
+            position: absolute;
+            top: 101%;
+        }
+        .header-area.header-sticky .nav li a:hover, .header-area.header-sticky .nav li a.active{
+            color: #ffb300 !important
+        }
+        .logo-img{
+            width: 13% !important;
+        }
+        .logo-container h2{
+            text-align: start;
+        }
+        .wrp-navbar-container{
+            padding: 0;
+        }
+}
+
+
+
+.swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    background: #000;
+    /* default color */
+    border-radius: 3px;
+    /* small rounded corners; set to 0 for sharp edges */
+    opacity: 1;
+    /* full visibility */
+    margin: 0 5px !important;
+    /* spacing between boxes */
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.swiper-pagination-bullet-active {
+    background: #ffa600;
+    /* active bullet color */
+    transform: scale(1.2);
+    /* slightly enlarge active box */
+}
+.swiper-pagination-bullet {
+    border-radius: 0;
+}
+.swiper-pagination-bullet {
+    border: 1px solid #444;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.3);
+}
+
+.btn-fab{
+    background-color: #e9d98f;
+    padding: 2% 3%;
+    color: #212741;
+    border-radius: 2%;
+}
+#our-mission .value-card i{
+    /* color : #212741; */
+    font-size: 40px;
+
+}
+
+#our-mission{
+    background-color: rgba(248, 249, 250, 0) !important;
+}
+
+#our-mission p{
+text-align: justify;
+color: white;
+}
+
+.highlighted-text {
+    color: #e9d98f;
+    font-weight: bold;
+}
+
+  .expertise-box ul {
+      list-style: square !important;
+  }
+
+ .expertise-box{
+    background: #e9d98f;
+}
+
+#main-services{
+    margin-top: 100px;
+}
+#blog-section{
+    margin-top: 100px;
+}
+
+#map-section{
+    margin-top: 100px;
+}
+
+.contact-us-form  .section-heading {
+     display: flex;
+     justify-content: center;
+ }
+ .form-btn-container{
+    display: flex;
+    justify-content: center;
+ }
+
+#map-section .section-heading{
+   display: flex;
+   justify-content: center;
+}
+
+#why-choose-us .why-choose-img{
+    border-radius: 10px;
+}
+#our-capabilities .section-heading h4{
+    text-align: start;
+}
+#our-capabilities  p {
+    text-align: justify;
+}
+#our-capabilities a{
+    background-color: #e9d98f;
+    font-size: 14px;
+    color: #212741;
+    padding: 10px 20px !important;
+    border-radius: 5px;
+    font-weight: 500;
+    line-height: 25px;
+    letter-spacing: 0.5px;
+}
+#about-us p{
+text-align: justify;
+color: white;
+}
+
+#uniqueness p{
+    text-align: justify;
+}
+
+#our-expertise .icon-circle{
+    background: #ffffff;
+}
+#our-expertise ul{
+    list-style: none;
+    padding-left: 0 !important;
+}
+nav{
+    display: flex;
+}
+.nav{
+    margin-top: auto;
+    margin-bottom: auto;
+    width: 100%;
+    justify-content: end;
+}
+
+.logo-img {
+    width: 18%;
+    background: #212741;
+    border-radius: 10px;
+}
+.header-area.header-sticky .nav li a.active{
+    color: #212741;
+}
+.header-top .container{
+    padding-left: 1%;
+    padding-right: 1%;
+}
+.header-area .main-nav .nav li a{
+    font-weight: 500;
+    color: #212741;
+    
+}
+
+.swiper-pagination{
+    rotate: 90deg;
+        position: absolute;
+        bottom: 242px !important;
+        right: -587px;
+}
+
+#services .section-heading{
+    justify-content: center;
+    display: flex;
+}
+#why-choose-us .section-heading {
+    justify-content: center;
+    display: flex;
+}
+.gold-text{
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FFCC00) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    color: transparent !important;
+}
+
+.gold-bg{
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FFCC00) !important;
+}
+
+.service-item h4{
+    color : white;
+
+}
+.service-item p {
+    color: white;
+
+}
+
+#why-choose-us .choose-list h6{
+    color: white;
+}
+#why-choose-us .choose-list h6 {
+    color: rgb(221, 221, 221);
+}
+
+#uniqueness .section-heading{
+    display: flex;
+justify-content: center;
+}
+
+#our-expertise .section-heading {
+    display: flex;
+    justify-content: center;
+}
+
+#our-expertise .expertise-item h5{
+    color: white;
+}
+#our-expertise .expertise-item ul li{
+    color : #b3b3b3;
+}
+#uniqueness .accordions{
+    background: none;
+}
+#uniqueness .accordions .accordion-body p{
+    color: white;
+}
+
+#uniqueness .accordions .accordion-body{
+    border : none;
+}
+
+#our-process .section-heading{
+    display: flex;
+    justify-content: center;
+}
+
+#our-process .item h4{
+    color: white;
+}
+#our-process .item p{
+    color: #b3b3b3;
+}
+
+#our-mission .value-card {
+    /* background: #2d2d2d; */
+    background: #1a1a1a;
+        border: 1px solid #414141;
+        border-radius: 10px;
+}
+#our-mission .value-card h6{
+    color: white;
+}
+
+#blog-section .section-heading{
+    display: flex;
+    justify-content: center;
+}
+.white-text{
+    color: white;
+}
+
+#products-covered .section-heading {
+    display: flex;
+    justify-content: center;
+}
+.header-area .main-nav{
+    min-height: 74px;
+    background: white;
+    padding-left: 1%;
+    padding-right: 1%;
+}
+
+.whu-left-content {
+    position: relative;
+    padding: 0;
+}
+.whu-left-content p{
+    position: absolute;
+    bottom: 0;
+    text-align: justify;
+    background: #000000bd;
+    padding: 2%;
+    color: #afafaf;
+}
+
+#advanced-tech{
+    margin-top: 110px;
+}
+
+.form-message h5{
+    color: white;
+    text-align: center;
+}
+
+.header-area .main-nav .nav li{
+    padding-left: 0px;
+    padding-right: 25px;
+}
+.header-area .main-nav .nav li a{
+    background-color: #002e6e;
+    color: #ffffff;
+    padding: 10px 20px !important;
+    display: inline-block;
+    font-weight: 500;
+    line-height: 25px;
+    height: auto;
+    border-radius: 5px;
+}
+.header-area.header-sticky .nav li a.active{
+    color: #ffffff;
+}
